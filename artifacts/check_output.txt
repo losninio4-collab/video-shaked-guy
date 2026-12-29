@@ -1,0 +1,23 @@
+PASS  rough.mp4 format  1280x720 30/1 h264
+PASS  rough.mp4 picture length = song length  3600 frames, song 3600
+PASS  rough.mp4 every cut found is on a beat  56 cuts, worst 0 frames
+PASS  rough.mp4 every planned cut is visible  56/56
+PASS  final.mp4 format  1280x720 30/1 h264
+PASS  final.mp4 picture length = song length  3600 frames, song 3600
+PASS  final.mp4 every cut found is on a beat  56 cuts, worst 0 frames
+PASS  final.mp4 every planned cut is visible  55/55
+PASS  length exactly 120 s, as the user asked  120.0 s
+NOTE  the course brief asks for 30-60 s; this film is 120.0 s
+PASS  1-3 special transitions, visible  1
+PASS  layer visible in final.mp4  15
+PASS  moving title visible in final.mp4  1
+PASS  captions visible in final.mp4  30
+PASS  the sound is the song
+PASS  every part starts on the beat nearest to the user's table  worst 0.34 s, half a beat is 0.34 s
+PASS  captions = lyrics  30 lines
+PASS  8+ clips, one row each in sources.csv  29 files
+PASS  every source row is complete
+PASS  8+ clips used in the film  29
+PASS  every clip has a credit in README.md
+PASS  no TODO left in README.md
+READY: 21/21 passed

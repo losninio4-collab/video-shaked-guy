@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+clips/*
+clips_norm/
+build/
+practice/
+*.mp4
+*.wav
+.env
+.DS_Store
+!/final.mp4
